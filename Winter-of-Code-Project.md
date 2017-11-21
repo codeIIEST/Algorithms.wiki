@@ -16,4 +16,4 @@ All such analysis will be done under a separate folder called analysis. Codes if
 
 ##### Documentation
 
-The code for any particular algorithm should be well documented along with comments. All the documentation that you see in the readme should be uploaded alongside with respective code in their respective folder. A separate folder should be made which contains resources like github repositories of algorithms where anyone can learn, useful video tutorials, and other stuff. Finally the individual should work with TravisCI and employ in the current repository.
+The code for any particular algorithm should be well documented along with comments. All the documentation that you see in the readme should be uploaded alongside with respective code in their respective folder. A separate folder should be made which contains resources like github repositories of algorithms where anyone can learn, useful video tutorials, and other stuff. Work on making the website more detailed (you will see an config.yml for branch `gh-pages` here since this is a jekyll blog). Finally the individual should work with TravisCI and employ in the current repository.
