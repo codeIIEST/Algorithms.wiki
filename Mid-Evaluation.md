@@ -25,3 +25,4 @@ Once the write-up is complete, post the url of the link in the following format 
 * [Debashish Mishra](https://github.com/Zanark/Algorithms/wiki/KWoC-Mid-Evaluation)
 * [Arkadyuti Paul](https://github.com/Arkadyuti30/Algorithms/wiki/KWoC-Mid-Evaluation) 
 * [Vyankatesh Berde](https://github.com/vyankatesh24/Algorithms/wiki/Mid-Evaluation-Write-Up)
+* [Abhishek Nalla](https://github.com/abhisheknalla/Algorithms/wiki/KWOC-Algorithms-Mid-Evaluation)
