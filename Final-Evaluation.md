@@ -7,3 +7,4 @@ Follow the instructions under mid-evaluation and add your reports here and if KW
 * [Priya7ngshu Yogi](https://github.com/Priyangshuyogi/Algorithms/wiki/Report-on-KWoC-Final-Evalution)
 * [Nandikesh Singh](https://github.com/nandikeshsingh/Algorithms/wiki/KWoC-Final-Evaluation)
 * [Abhishek Nalla(registered in KWoC as Abhisehk Nalla)](https://github.com/abhisheknalla/Algorithms/wiki/KWOC-FINAL-EVALUATION-PAGE)
+* [Sagar Gupta](https://github.com/sgrG24/Algorithms/wiki/KWOC-Final-report)
