@@ -10,3 +10,4 @@ Follow the instructions under mid-evaluation and add your reports here and if KW
 * [Sagar Gupta](https://github.com/sgrG24/Algorithms/wiki/KWOC-Final-report)
 * [Vyankatesh Berde](https://github.com/vyankatesh24/Algorithms/wiki/KWOC-Report)
 * [Mitali Bante](https://github.com/mitali004/Algorithms/wiki/KWoC-Final-Report)
+* [Arkadyuti Paul](https://github.com/Arkadyuti30/Algorithms/wiki/KWoC-Final-Evaluation)
